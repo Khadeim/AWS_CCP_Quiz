@@ -1,0 +1,54 @@
+questions = [
+    # COMPUTE
+    {"category": "Compute", "question": "Which AWS service provides serverless compute?", "options": ["1. EC2", "2. S3", "3. Lambda", "4. CloudFront"], "answer": "3", "explanation": "AWS Lambda lets you run code without provisioning or managing servers."},
+    {"category": "Compute", "question": "Which service allows you to run virtual servers in the cloud?", "options": ["1. EC2", "2. S3", "3. RDS", "4. IAM"], "answer": "1", "explanation": "Amazon EC2 provides resizable compute capacity in the cloud."},
+    {"category": "Compute", "question": "Which service can automatically scale compute capacity based on demand?", "options": ["1. Auto Scaling", "2. CloudFront", "3. S3", "4. RDS"], "answer": "1", "explanation": "Auto Scaling automatically adjusts compute capacity to maintain performance."},
+    {"category": "Compute", "question": "Which AWS compute service is best for running containers?", "options": ["1. Lambda", "2. ECS", "3. S3", "4. CloudTrail"], "answer": "2", "explanation": "Amazon ECS allows you to run Docker containers at scale."},
+    {"category": "Compute", "question": "Which service provides a fully managed Kubernetes cluster?", "options": ["1. Lambda", "2. EKS", "3. EC2", "4. Elastic Beanstalk"], "answer": "2", "explanation": "Amazon EKS lets you run Kubernetes clusters without managing the control plane."},
+    {"category": "Compute", "question": "Which service is designed for deploying and managing web applications easily?", "options": ["1. Elastic Beanstalk", "2. EC2", "3. Lambda", "4. CloudFront"], "answer": "1", "explanation": "Elastic Beanstalk automates deployment, capacity provisioning, and load balancing."},
+
+    # STORAGE
+    {"category": "Storage", "question": "Which service is best for object storage?", "options": ["1. S3", "2. EBS", "3. Glacier", "4. DynamoDB"], "answer": "1", "explanation": "Amazon S3 provides highly durable, scalable object storage."},
+    {"category": "Storage", "question": "Which service is ideal for long-term archival storage?", "options": ["1. S3", "2. Glacier", "3. RDS", "4. CloudFront"], "answer": "2", "explanation": "Amazon Glacier is for low-cost archival and long-term storage."},
+    {"category": "Storage", "question": "Which service provides persistent block storage for EC2?", "options": ["1. S3", "2. EBS", "3. Lambda", "4. CloudFront"], "answer": "2", "explanation": "Amazon EBS provides block storage that persists independently of EC2 instances."},
+    {"category": "Storage", "question": "Which service provides file storage that can be mounted by multiple EC2 instances?", "options": ["1. EFS", "2. S3", "3. EBS", "4. Glacier"], "answer": "1", "explanation": "Amazon EFS provides scalable, shared file storage for Linux workloads."},
+    {"category": "Storage", "question": "Which storage class is the most cost-efficient for infrequently accessed data?", "options": ["1. S3 Standard", "2. S3 Standard-IA", "3. Glacier", "4. EBS"], "answer": "2", "explanation": "S3 Standard-Infrequent Access (IA) is for data accessed less frequently but requires rapid access."},
+
+    # SECURITY
+    {"category": "Security", "question": "What is the primary purpose of IAM?", "options": ["1. Billing", "2. Identity & Access Management", "3. Hosting Websites", "4. Monitoring Logs"], "answer": "2", "explanation": "IAM controls who can access AWS resources and what actions they can perform."},
+    {"category": "Security", "question": "Which service provides managed DDoS protection?", "options": ["1. Shield", "2. WAF", "3. GuardDuty", "4. Inspector"], "answer": "1", "explanation": "AWS Shield provides managed DDoS protection for applications."},
+    {"category": "Security", "question": "Which service monitors malicious or unauthorized activity?", "options": ["1. CloudTrail", "2. GuardDuty", "3. Inspector", "4. Shield"], "answer": "2", "explanation": "Amazon GuardDuty continuously monitors for threats and suspicious behaviour."},
+    {"category": "Security", "question": "Which service allows you to centrally manage encryption keys?", "options": ["1. KMS", "2. IAM", "3. CloudHSM", "4. Shield"], "answer": "1", "explanation": "AWS KMS lets you create and control encryption keys centrally."},
+    {"category": "Security", "question": "Which service helps you audit API activity in your AWS account?", "options": ["1. CloudTrail", "2. CloudWatch", "3. GuardDuty", "4. Inspector"], "answer": "1", "explanation": "AWS CloudTrail records API calls made in your AWS account for auditing."},
+
+    # NETWORKING & CONTENT DELIVERY
+    {"category": "Networking", "question": "Which AWS service provides a content delivery network?", "options": ["1. CloudFront", "2. Route 53", "3. VPC", "4. API Gateway"], "answer": "1", "explanation": "Amazon CloudFront delivers content globally with low latency."},
+    {"category": "Networking", "question": "Which service manages DNS and domain names?", "options": ["1. Route 53", "2. VPC", "3. CloudTrail", "4. ELB"], "answer": "1", "explanation": "Amazon Route 53 provides scalable DNS and domain registration."},
+    {"category": "Networking", "question": "Which service allows you to create a private network in AWS?", "options": ["1. VPC", "2. CloudFront", "3. Route 53", "4. API Gateway"], "answer": "1", "explanation": "Amazon VPC lets you provision a logically isolated network in AWS."},
+    {"category": "Networking", "question": "Which service distributes traffic across multiple EC2 instances?", "options": ["1. ELB", "2. Route 53", "3. CloudFront", "4. API Gateway"], "answer": "1", "explanation": "Elastic Load Balancing distributes incoming traffic to improve availability."},
+
+    # DATABASE
+    {"category": "Database", "question": "Which service provides a fully managed relational database?", "options": ["1. RDS", "2. DynamoDB", "3. Redshift", "4. Aurora"], "answer": "1", "explanation": "Amazon RDS manages relational databases like MySQL, PostgreSQL, etc."},
+    {"category": "Database", "question": "Which AWS service is a NoSQL key-value and document database?", "options": ["1. RDS", "2. DynamoDB", "3. Redshift", "4. Aurora"], "answer": "2", "explanation": "DynamoDB is a fully managed NoSQL database."},
+    {"category": "Database", "question": "Which service is designed for data warehousing?", "options": ["1. RDS", "2. DynamoDB", "3. Redshift", "4. Aurora"], "answer": "3", "explanation": "Amazon Redshift is used for fast, scalable data warehousing."},
+    {"category": "Database", "question": "Which service is a MySQL and PostgreSQL compatible relational database?", "options": ["1. Aurora", "2. DynamoDB", "3. Redshift", "4. RDS"], "answer": "1", "explanation": "Amazon Aurora is a MySQL and PostgreSQL compatible relational database with high performance."},
+
+    # BILLING & PRICING
+    {"category": "Billing", "question": "Which service provides detailed billing reports?", "options": ["1. Cost Explorer", "2. CloudWatch", "3. S3", "4. IAM"], "answer": "1", "explanation": "AWS Cost Explorer helps analyse AWS costs and usage."},
+    {"category": "Billing", "question": "Which pricing model charges you only for what you use?", "options": ["1. Subscription", "2. Pay-as-you-go", "3. Reserved", "4. Spot"], "answer": "2", "explanation": "Pay-as-you-go charges are based on actual usage."},
+    {"category": "Billing", "question": "Which pricing model allows you to reserve capacity for 1 or 3 years?", "options": ["1. On-Demand", "2. Reserved Instances", "3. Spot Instances", "4. Savings Plan"], "answer": "2", "explanation": "Reserved Instances let you commit to usage and get discounted pricing."},
+    {"category": "Billing", "question": "Which service helps forecast costs and usage?", "options": ["1. Budgets", "2. Cost Explorer", "3. CloudWatch", "4. IAM"], "answer": "1", "explanation": "AWS Budgets allows setting alerts and forecasts for costs and usage."},
+
+    # CLOUD CONCEPTS
+    {"category": "Cloud Concepts", "question": "What is the main advantage of cloud computing?", "options": ["1. High upfront costs", "2. Scalability and flexibility", "3. Limited resources", "4. Physical hardware management"], "answer": "2", "explanation": "Cloud computing allows on-demand resource access and scalability."},
+    {"category": "Cloud Concepts", "question": "Which model provides shared responsibility for security?", "options": ["1. SaaS", "2. PaaS", "3. IaaS", "4. All of the above"], "answer": "4", "explanation": "All AWS cloud models follow a shared responsibility model."},
+    {"category": "Cloud Concepts", "question": "What is elasticity in cloud computing?", "options": ["1. Ability to scale up and down resources automatically", "2. Permanent resource allocation", "3. Fixed costs", "4. On-premises hardware"], "answer": "1", "explanation": "Elasticity is the ability to scale resources dynamically based on demand."},
+    {"category": "Cloud Concepts", "question": "What is meant by a region in AWS?", "options": ["1. A global data centre", "2. A geographical area with multiple data centres", "3. A single availability zone", "4. An on-premises network"], "answer": "2", "explanation": "A region is a geographical area containing multiple Availability Zones."},
+
+    # WELL-ARCHITECTED FRAMEWORK
+    {"category": "Well-Architected Framework", "question": "Which pillar focuses on cost efficiency?", "options": ["1. Security", "2. Operational Excellence", "3. Cost Optimisation", "4. Reliability"], "answer": "3", "explanation": "Cost Optimisation ensures efficient use of resources to reduce costs."},
+    {"category": "Well-Architected Framework", "question": "Which pillar ensures systems can recover from failures?", "options": ["1. Reliability", "2. Security", "3. Performance Efficiency", "4. Sustainability"], "answer": "1", "explanation": "The Reliability pillar focuses on recovery and availability."},
+    {"category": "Well-Architected Framework", "question": "Which pillar focuses on securing data and resources?", "options": ["1. Security", "2. Cost Optimisation", "3. Reliability", "4. Performance Efficiency"], "answer": "1", "explanation": "Security pillar ensures protection of information, systems, and assets."},
+    {"category": "Well-Architected Framework", "question": "Which pillar focuses on using resources efficiently to meet system requirements?", "options": ["1. Performance Efficiency", "2. Reliability", "3. Security", "4. Operational Excellence"], "answer": "1", "explanation": "Performance Efficiency ensures efficient use of computing resources."},
+    {"category": "Well-Architected Framework", "question": "Which pillar focuses on minimising environmental impact?", "options": ["1. Sustainability", "2. Security", "3. Reliability", "4. Cost Optimisation"], "answer": "1", "explanation": "The Sustainability pillar focuses on reducing the environmental footprint of cloud workloads."},
+]
